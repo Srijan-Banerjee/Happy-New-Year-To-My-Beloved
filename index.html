@@ -1,0 +1,538 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Happy New Year, Monali — with love, Srijan</title>
+  <meta name="description" content="A little New Year universe made from six frames of us, one letter from Srijan to Monali, and our song playing softly underneath.">
+  <meta name="theme-color" content="#10050a">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2310060a'/%3E%3Cpath d='M32 52S12 40 12 24c0-7 5-12 12-12 4 0 7 2 8 5 1-3 4-5 8-5 7 0 12 5 12 12 0 16-20 28-20 28Z' fill='%23f4d7b2'/%3E%3C/svg%3E">
+
+  <link rel="preload" href="assets/fonts/CormorantGaramond-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/CormorantGaramond-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/Manrope-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/GreatVibes-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+</head>
+<body class="is-locked">
+
+  <canvas class="ambient" id="ambient" aria-hidden="true"></canvas>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+
+  <div id="page" inert>
+
+    <a class="skip-link" href="#main">Skip to our story</a>
+
+    <!-- ══════════════ TOP BAR ══════════════ -->
+    <header class="topbar" id="topbar">
+      <a class="brand" href="#top" aria-label="Srijan and Monali — back to the beginning">
+        <span class="brand__mark" aria-hidden="true">S<svg viewBox="0 0 24 24"><path d="M12 21.1 10.6 19.8C5.4 15.1 2 12 2 8.3 2 5.2 4.4 3 7.4 3c1.7 0 3.4.8 4.6 2.1C13.2 3.8 14.9 3 16.6 3 19.6 3 22 5.2 22 8.3c0 3.7-3.4 6.8-8.6 11.5L12 21.1Z"/></svg>M</span>
+        <span class="brand__text">Srijan <i>&amp;</i> Monali</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#frames" data-nav="frames">Us, in frames</a>
+        <a href="#letter" data-nav="letter">The letter</a>
+        <a href="#promises" data-nav="promises">2027</a>
+        <a href="#wish" data-nav="wish">Make a wish</a>
+      </nav>
+      <a class="topbar__pill" href="#letter">
+        <span class="topbar__dot" aria-hidden="true"></span> For Monali
+      </a>
+    </header>
+
+    <main id="main" tabindex="-1">
+
+      <!-- ══════════════ HERO ══════════════ -->
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero__bg" aria-hidden="true">
+          <span class="hero__glow hero__glow--rose"></span>
+          <span class="hero__glow hero__glow--wine"></span>
+          <span class="hero__year">2027</span>
+        </div>
+
+        <div class="container hero__grid">
+          <div class="hero__copy">
+            <p class="eyebrow hero__eyebrow"><span class="eyebrow__line" aria-hidden="true"></span> A New Year letter · 2027</p>
+            <h1 class="hero__title" id="hero-title" tabindex="-1">
+              <span class="line" style="--ld:.24s"><span>Happy</span></span>
+              <span class="line" style="--ld:.36s"><span>New Year,</span></span>
+              <span class="line line--em" style="--ld:.48s"><span><em>Monali.</em></span></span>
+            </h1>
+            <p class="hero__lede">Some feelings are too big for a text message. So I built you a little universe — six frames of us, one letter from my heart, and our song playing softly underneath.</p>
+            <div class="hero__actions">
+              <a class="btn btn--gold" href="#letter">
+                <span>Read my letter</span>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+              <a class="btn btn--ghost" href="#frames">
+                <span>See us in frames</span>
+                <span class="btn__count">06</span>
+              </a>
+            </div>
+            <p class="hero__sign"><span class="hero__sign-line" aria-hidden="true"></span> from Srijan, with all my heart</p>
+          </div>
+
+          <div class="hero__visual" aria-hidden="true">
+            <div class="heart-stage" id="heartStage">
+              <span class="heart-halo"></span>
+              <span class="orbit orbit--one"><span class="orbit__dot"></span></span>
+              <span class="orbit orbit--two"><span class="orbit__dot"></span></span>
+
+              <svg class="heart-fallback" viewBox="0 0 200 180" aria-hidden="true">
+                <defs>
+                  <linearGradient id="heartFallbackGrad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#ffd9d1"/>
+                    <stop offset=".42" stop-color="#e87991"/>
+                    <stop offset="1" stop-color="#701d3d"/>
+                  </linearGradient>
+                </defs>
+                <path d="M100 168S16 118 16 57C16 27 39 8 65 8c15 0 28 7 35 19C107 15 120 8 135 8c26 0 49 19 49 49 0 61-84 111-84 111Z" fill="url(#heartFallbackGrad)"/>
+              </svg>
+
+              <canvas class="heart-canvas" id="heartCanvas" width="600" height="600"></canvas>
+
+              <span class="spark spark--1"><svg viewBox="0 0 24 24"><path d="M12 0c.55 7.05 4.95 11.45 12 12-7.05.55-11.45 4.95-12 12-.55-7.05-4.95-11.45-12-12C7.05 11.45 11.45 7.05 12 0Z"/></svg></span>
+              <span class="spark spark--2"><svg viewBox="0 0 24 24"><path d="M12 0c.55 7.05 4.95 11.45 12 12-7.05.55-11.45 4.95-12 12-.55-7.05-4.95-11.45-12-12C7.05 11.45 11.45 7.05 12 0Z"/></svg></span>
+              <span class="spark spark--3"><svg viewBox="0 0 24 24"><path d="M12 0c.55 7.05 4.95 11.45 12 12-7.05.55-11.45 4.95-12 12-.55-7.05-4.95-11.45-12-12C7.05 11.45 11.45 7.05 12 0Z"/></svg></span>
+              <span class="spark spark--4"><svg viewBox="0 0 24 24"><path d="M12 0c.55 7.05 4.95 11.45 12 12-7.05.55-11.45 4.95-12 12-.55-7.05-4.95-11.45-12-12C7.05 11.45 11.45 7.05 12 0Z"/></svg></span>
+              <span class="spark spark--5"><svg viewBox="0 0 24 24"><path d="M12 0c.55 7.05 4.95 11.45 12 12-7.05.55-11.45 4.95-12 12-.55-7.05-4.95-11.45-12-12C7.05 11.45 11.45 7.05 12 0Z"/></svg></span>
+
+              <div class="hero__tag">
+                <span class="hero__tag-icon">✦</span>
+                <span>
+                  <small>OUR LITTLE UNIVERSE</small>
+                  <strong>2026 <span>→</span> 2027</strong>
+                </span>
+              </div>
+              <div class="hero__badge"><i></i> 06 frames · 01 favourite person</div>
+              <div class="hero__script">tum se hi
+                <svg class="hero__script-line" viewBox="0 0 140 12" fill="none" aria-hidden="true"><path d="M3 8.5C34 2.5 76 1.5 137 6.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a class="hero__scroll" href="#frames" aria-label="Scroll to our frames">
+          <span>Scroll</span>
+          <span class="hero__scroll-line" aria-hidden="true"></span>
+        </a>
+      </section>
+
+      <!-- ══════════════ MARQUEE ══════════════ -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <div class="marquee__group">
+            <span>Happy New Year, Monali</span><i>✦</i>
+            <span class="em">Tum se hi</span><i>✦</i>
+            <span>Srijan &amp; Monali</span><i>✦</i>
+            <span class="em">2026 → 2027</span><i>✦</i>
+            <span>Us, against everything</span><i>✦</i>
+            <span class="em">I loveee youuu 3000</span><i>✦</i>
+          </div>
+          <div class="marquee__group">
+            <span>Happy New Year, Monali</span><i>✦</i>
+            <span class="em">Tum se hi</span><i>✦</i>
+            <span>Srijan &amp; Monali</span><i>✦</i>
+            <span class="em">2026 → 2027</span><i>✦</i>
+            <span>Us, against everything</span><i>✦</i>
+            <span class="em">I loveee youuu 3000</span><i>✦</i>
+          </div>
+        </div>
+      </div>
+
+      <!-- ══════════════ FRAMES / 3D CAROUSEL ══════════════ -->
+      <section class="frames section" id="frames" aria-labelledby="frames-title">
+        <div class="container">
+          <header class="section-head" data-reveal>
+            <div class="section-head__main">
+              <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span> Chapter 01 · Us, in frames</p>
+              <h2 class="section-title" id="frames-title">Six frames,<br><em>one whole world.</em></h2>
+            </div>
+            <div class="section-head__aside">
+              <p>A handful of moments I keep coming back to — the ordinary ones that somehow hold everything. Spin through them slowly, or let them turn on their own.</p>
+              <p class="frames__hint">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 11V6.5a1.5 1.5 0 0 1 3 0V10m0-.5a1.5 1.5 0 0 1 3 0V11m0-.5a1.5 1.5 0 0 1 3 0V15c0 3.3-2.7 6-6 6h-1.2c-1.7 0-3.3-.8-4.3-2.1L3 15.4a1.6 1.6 0 0 1 2.4-2.1L8 15.5"/></svg>
+                drag, scroll, or open a frame
+              </p>
+            </div>
+          </header>
+
+          <div class="carousel" id="carousel" data-reveal style="--delay:120ms">
+            <div class="carousel__glow" aria-hidden="true"></div>
+            <div class="carousel__ring" aria-hidden="true"></div>
+
+            <div class="carousel__stage" id="carouselStage" role="region" aria-roledescription="carousel" aria-label="Our favourite memories">
+              <button class="memory-card" type="button" data-index="0" aria-label="Open frame 1 of 6: Your hand in mine">
+                <span class="memory-card__frame">
+                  <span class="memory-card__img">
+                    <img src="assets/images/hand-hold-card.jpg" alt="" width="800" height="1000" draggable="false" fetchpriority="high">
+                    <span class="memory-card__shade"></span>
+                    <span class="memory-card__num">01 <i>/ 06</i></span>
+                    <span class="memory-card__caption">
+                      <span class="memory-card__script">the safest place</span>
+                      <span class="memory-card__title">Your hand in mine</span>
+                      <span class="memory-card__cue">Open memory <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                    </span>
+                  </span>
+                </span>
+              </button>
+
+              <button class="memory-card" type="button" data-index="1" aria-label="Open frame 2 of 6: Right where I belong">
+                <span class="memory-card__frame">
+                  <span class="memory-card__img">
+                    <img src="assets/images/head-kiss-card.jpg" alt="" width="800" height="1000" draggable="false">
+                    <span class="memory-card__shade"></span>
+                    <span class="memory-card__num">02 <i>/ 06</i></span>
+                    <span class="memory-card__caption">
+                      <span class="memory-card__script">a little kiss, a lot of forever</span>
+                      <span class="memory-card__title">Right where I belong</span>
+                      <span class="memory-card__cue">Open memory <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                    </span>
+                  </span>
+                </span>
+              </button>
+
+              <button class="memory-card" type="button" data-index="2" aria-label="Open frame 3 of 6: Home is you">
+                <span class="memory-card__frame">
+                  <span class="memory-card__img">
+                    <img src="assets/images/hug-card.jpg" alt="" width="800" height="1000" draggable="false">
+                    <span class="memory-card__shade"></span>
+                    <span class="memory-card__num">03 <i>/ 06</i></span>
+                    <span class="memory-card__caption">
+                      <span class="memory-card__script">tucked into you</span>
+                      <span class="memory-card__title">Home is you</span>
+                      <span class="memory-card__cue">Open memory <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                    </span>
+                  </span>
+                </span>
+              </button>
+
+              <button class="memory-card" type="button" data-index="3" aria-label="Open frame 4 of 6: No occasion. Just us.">
+                <span class="memory-card__frame">
+                  <span class="memory-card__img">
+                    <img src="assets/images/random-date-card.jpg" alt="" width="800" height="1000" draggable="false">
+                    <span class="memory-card__shade"></span>
+                    <span class="memory-card__num">04 <i>/ 06</i></span>
+                    <span class="memory-card__caption">
+                      <span class="memory-card__script">my favourite kind of day</span>
+                      <span class="memory-card__title">No occasion. Just us.</span>
+                      <span class="memory-card__cue">Open memory <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                    </span>
+                  </span>
+                </span>
+              </button>
+
+              <button class="memory-card" type="button" data-index="4" aria-label="Open frame 5 of 6: Softly, always">
+                <span class="memory-card__frame">
+                  <span class="memory-card__img">
+                    <img src="assets/images/rose-card.jpg" alt="" width="800" height="1000" draggable="false">
+                    <span class="memory-card__shade"></span>
+                    <span class="memory-card__num">05 <i>/ 06</i></span>
+                    <span class="memory-card__caption">
+                      <span class="memory-card__script">in every little thing</span>
+                      <span class="memory-card__title">Softly, always</span>
+                      <span class="memory-card__cue">Open memory <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                    </span>
+                  </span>
+                </span>
+              </button>
+
+              <button class="memory-card" type="button" data-index="5" aria-label="Open frame 6 of 6: My partner in crime">
+                <span class="memory-card__frame">
+                  <span class="memory-card__img">
+                    <img src="assets/images/sm-card.jpg" alt="" width="800" height="1000" draggable="false">
+                    <span class="memory-card__shade"></span>
+                    <span class="memory-card__num">06 <i>/ 06</i></span>
+                    <span class="memory-card__caption">
+                      <span class="memory-card__script">us, against everything</span>
+                      <span class="memory-card__title">My partner in crime</span>
+                      <span class="memory-card__cue">Open memory <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+                    </span>
+                  </span>
+                </span>
+              </button>
+            </div>
+
+            <div class="carousel__controls">
+              <button class="icon-btn" id="prevBtn" type="button" aria-label="Previous frame">
+                <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+              </button>
+              <div class="carousel__dots" id="carouselDots" role="group" aria-label="Choose a frame"></div>
+              <button class="icon-btn" id="nextBtn" type="button" aria-label="Next frame">
+                <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+
+            <div class="carousel__foot" aria-hidden="true">
+              <span class="carousel__count"><b id="frameCurrent">01</b><span> / 06</span></span>
+              <span class="carousel__auto"><i></i> turning slowly</span>
+            </div>
+            <p class="sr-only" id="carouselLive" aria-live="polite"></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════ LETTER ══════════════ -->
+      <section class="letter section" id="letter" aria-labelledby="letter-title">
+        <span class="letter__glow" aria-hidden="true"></span>
+        <div class="container letter__grid">
+          <div class="letter__intro" data-reveal>
+            <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span> Chapter 02 · From me to you</p>
+            <h2 class="section-title" id="letter-title">Some things are too big for a text,<br><em>so I wrote them here.</em></h2>
+            <p class="letter__note">A letter I meant to say out loud, in a hundred different ways. Read it slowly — every word is yours.</p>
+            <dl class="letter__meta">
+              <div><dt>From</dt><dd>Srijan</dd></div>
+              <div><dt>To</dt><dd>Monali</dd></div>
+              <div><dt>Written</dt><dd>New Year’s Eve, 2026</dd></div>
+            </dl>
+            <p class="letter__hand">sealed with a little bit of my heart <svg viewBox="0 0 60 24" width="46" height="20" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14c10-9 20-8 24-2 4-9 15-11 20-4 4 5-3 9-8 4-4-4 1-9 8-6 4 2 6 5 10 2"/></svg></p>
+          </div>
+
+          <div class="letter__scene" data-reveal style="--delay:120ms">
+            <div class="paper-stack" aria-hidden="true"><span></span><span></span></div>
+            <article class="paper" id="paper" aria-label="New Year letter from Srijan to Monali">
+              <div class="paper__seal" aria-hidden="true"><span>S</span><svg viewBox="0 0 24 24"><path d="M12 21.1 10.6 19.8C5.4 15.1 2 12 2 8.3 2 5.2 4.4 3 7.4 3c1.7 0 3.4.8 4.6 2.1C13.2 3.8 14.9 3 16.6 3 19.6 3 22 5.2 22 8.3c0 3.7-3.4 6.8-8.6 11.5L12 21.1Z"/></svg><span>M</span></div>
+              <header class="paper__head">
+                <span>From the heart of Srijan</span>
+                <i aria-hidden="true">✦</i>
+                <span>For Monali · 2027</span>
+              </header>
+              <div class="paper__body">
+                <p class="paper__greeting">Happy New Year, <em>Monali!</em></p>
+                <p>Looking back at 2026, my favorite part of it all was simply having you in my life, from our best-friend days to everything we've become. Thank you for the late-night talks, for making me smile on tough days, and for always reminding me that no matter what happens, it’s always you and me against the problem, never you vs me.</p>
+                <p>As we step into 2027, I’m wishing you all the happiness and success you deserve, especially as you chase your dreams. I can’t wait to watch you improve more and more over the years just like this, cheering you on through every milestone, and making a whole lot more memories together this year. <span class="paper__closing">I Loveee Youuu 3000 <span class="paper__emojis"><span class="emoji" role="img" aria-label="heart with ribbon"><img src="assets/images/emoji-heart-ribbon.svg" alt="" width="28" height="28"><span class="emoji__fallback" aria-hidden="true">💝</span></span><span class="emoji" role="img" aria-label="growing heart"><img src="assets/images/emoji-growing-heart.svg" alt="" width="28" height="28"><span class="emoji__fallback" aria-hidden="true">💗</span></span><span class="emoji" role="img" aria-label="beating heart"><img src="assets/images/emoji-beating-heart.svg" alt="" width="28" height="28"><span class="emoji__fallback" aria-hidden="true">💓</span></span></span></span></p>
+              </div>
+              <footer class="paper__foot">
+                <div class="paper__sign">
+                  <span class="paper__sign-script">Srijan</span>
+                  <span class="paper__sign-label">for Monali, always</span>
+                </div>
+                <span class="paper__stamp" aria-hidden="true">2027</span>
+              </footer>
+            </article>
+            <span class="letter__wax-note" aria-hidden="true">always, us.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════ PROMISES ══════════════ -->
+      <section class="promises section" id="promises" aria-labelledby="promises-title">
+        <span class="promises__bgtext" aria-hidden="true">2027</span>
+        <div class="container">
+          <header class="section-head section-head--center" data-reveal>
+            <p class="eyebrow eyebrow--center"><span class="eyebrow__line" aria-hidden="true"></span> Chapter 03 · Into 2027 <span class="eyebrow__line" aria-hidden="true"></span></p>
+            <h2 class="section-title" id="promises-title">Three little promises,<br><em>carried into forever.</em></h2>
+            <p class="section-sub">Not grand resolutions — just the things I want to keep choosing, every single day of this new year.</p>
+          </header>
+
+          <div class="promises__grid">
+            <article class="promise-card" data-tilt data-reveal style="--delay:0ms">
+              <span class="promise-card__glow" aria-hidden="true"></span>
+              <div class="promise-card__top">
+                <span class="promise-card__num">01</span>
+                <span class="promise-card__icon">
+                  <svg viewBox="0 0 64 64" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="25" cy="32" r="14"/><circle cx="39" cy="32" r="14"/><path d="M32 19.5v25"/></svg>
+                </span>
+              </div>
+              <h3>Us, against the problem.</h3>
+              <p>Whatever 2027 brings our way, it will never be you versus me. It will always be you and me, side by side, against whatever comes next.</p>
+              <div class="promise-card__foot">
+                <span>my favourite team</span>
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 21.1 10.6 19.8C5.4 15.1 2 12 2 8.3 2 5.2 4.4 3 7.4 3c1.7 0 3.4.8 4.6 2.1C13.2 3.8 14.9 3 16.6 3 19.6 3 22 5.2 22 8.3c0 3.7-3.4 6.8-8.6 11.5L12 21.1Z"/></svg>
+              </div>
+            </article>
+
+            <article class="promise-card" data-tilt data-reveal style="--delay:130ms">
+              <span class="promise-card__glow" aria-hidden="true"></span>
+              <div class="promise-card__top">
+                <span class="promise-card__num">02</span>
+                <span class="promise-card__icon">
+                  <svg viewBox="0 0 64 64" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10l5.4 14.6L52 30l-14.6 5.4L32 50l-5.4-14.6L12 30l14.6-5.4L32 10Z"/><path d="M50 12v7M46.5 15.5h7M14 46v6M11 49h6"/></svg>
+                </span>
+              </div>
+              <h3>Your loudest cheerleader.</h3>
+              <p>I can’t wait to watch you chase your dreams, grow more and more into your light, and reach every milestone. I’ll be right there in your corner, cheering the loudest.</p>
+              <div class="promise-card__foot">
+                <span>in your corner, always</span>
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 21.1 10.6 19.8C5.4 15.1 2 12 2 8.3 2 5.2 4.4 3 7.4 3c1.7 0 3.4.8 4.6 2.1C13.2 3.8 14.9 3 16.6 3 19.6 3 22 5.2 22 8.3c0 3.7-3.4 6.8-8.6 11.5L12 21.1Z"/></svg>
+              </div>
+            </article>
+
+            <article class="promise-card" data-tilt data-reveal style="--delay:260ms">
+              <span class="promise-card__glow" aria-hidden="true"></span>
+              <div class="promise-card__top">
+                <span class="promise-card__num">03</span>
+                <span class="promise-card__icon">
+                  <svg viewBox="0 0 64 64" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="19" width="48" height="34" rx="6"/><path d="M22 19l3.5-6h13L42 19"/><circle cx="32" cy="36" r="9.5"/><path d="M46 27h.01"/></svg>
+                </span>
+              </div>
+              <h3>More ordinary magic.</h3>
+              <p>More late-night talks, more unplanned dates, more silly photos, and a whole lot more memories together this year — the little ordinary days included.</p>
+              <div class="promise-card__foot">
+                <span>to be continued…</span>
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 21.1 10.6 19.8C5.4 15.1 2 12 2 8.3 2 5.2 4.4 3 7.4 3c1.7 0 3.4.8 4.6 2.1C13.2 3.8 14.9 3 16.6 3 19.6 3 22 5.2 22 8.3c0 3.7-3.4 6.8-8.6 11.5L12 21.1Z"/></svg>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════ FINALE / WISH ══════════════ -->
+      <section class="finale" id="wish" aria-labelledby="wish-title">
+        <canvas class="finale__sky" id="sky" aria-hidden="true"></canvas>
+        <div class="finale__vignette" aria-hidden="true"></div>
+        <div class="finale__inner container">
+          <p class="eyebrow eyebrow--center" data-reveal><span class="eyebrow__line" aria-hidden="true"></span> One last thing, Monali <span class="eyebrow__line" aria-hidden="true"></span></p>
+          <h2 class="finale__title" id="wish-title" data-reveal style="--delay:100ms">Here’s to us,<br><em>and every year after.</em></h2>
+          <p class="finale__lede" data-reveal style="--delay:200ms">Tum se hi — in every prayer, every plan, and every ordinary day. Tap the sky and make a wish; I’ll spend the whole year helping it come true.</p>
+          <div class="finale__actions" data-reveal style="--delay:300ms">
+            <button class="btn btn--gold" id="wishBtn" type="button">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12 0c.55 7.05 4.95 11.45 12 12-7.05.55-11.45 4.95-12 12-.55-7.05-4.95-11.45-12-12C7.05 11.45 11.45 7.05 12 0Z"/></svg>
+              <span>Make a wish for us</span>
+            </button>
+          </div>
+          <div class="wish-note" id="wishNote" data-reveal style="--delay:380ms">
+            <span class="wish-note__mark" aria-hidden="true">✦</span>
+            <span id="wishText" aria-live="polite">The stars are listening. Tap anywhere in the sky, or press the button.</span>
+          </div>
+          <p class="finale__script" data-reveal style="--delay:460ms">tum se hi, <span>always.</span></p>
+        </div>
+      </section>
+    </main>
+
+    <!-- ══════════════ FOOTER ══════════════ -->
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__brand">
+          <span class="brand__mark" aria-hidden="true">S<svg viewBox="0 0 24 24"><path d="M12 21.1 10.6 19.8C5.4 15.1 2 12 2 8.3 2 5.2 4.4 3 7.4 3c1.7 0 3.4.8 4.6 2.1C13.2 3.8 14.9 3 16.6 3 19.6 3 22 5.2 22 8.3c0 3.7-3.4 6.8-8.6 11.5L12 21.1Z"/></svg>M</span>
+          <p>Made with every bit of my heart,<br>by <strong>Srijan</strong> — for <strong>Monali</strong>.</p>
+        </div>
+        <div class="footer__right">
+          <p class="footer__song">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>
+            Playing softly: <strong>Tum Se Hi</strong> · Pritam, Mohit Chauhan · <em>Jab We Met</em> (2007)
+          </p>
+          <p class="footer__copy">New Year 2027 · 31.12.2026 — 01.01.2027</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ══════════════ MUSIC DOCK ══════════════ -->
+    <aside class="music-dock" id="musicDock" aria-label="Background music player">
+      <div class="music-dock__disc" aria-hidden="true">
+        <div class="music-dock__vinyl">
+          <span class="music-dock__label">S<svg viewBox="0 0 24 24"><path d="M12 21.1 10.6 19.8C5.4 15.1 2 12 2 8.3 2 5.2 4.4 3 7.4 3c1.7 0 3.4.8 4.6 2.1C13.2 3.8 14.9 3 16.6 3 19.6 3 22 5.2 22 8.3c0 3.7-3.4 6.8-8.6 11.5L12 21.1Z"/></svg>M</span>
+        </div>
+      </div>
+      <div class="music-dock__body">
+        <div class="music-dock__row">
+          <div class="music-dock__meta">
+            <span class="music-dock__title">Tum Se Hi</span>
+            <span class="music-dock__sub" id="musicSub">Pritam · Mohit Chauhan</span>
+          </div>
+          <button class="music-dock__btn" id="musicToggle" type="button" aria-label="Play Tum Se Hi">
+            <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a.8.8 0 0 0 1.25.66l10-6.5a.8.8 0 0 0 0-1.32l-10-6.5A.8.8 0 0 0 8 5.5Z"/></svg>
+            <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="5" width="4" height="14" rx="1.2"/><rect x="13.5" y="5" width="4" height="14" rx="1.2"/></svg>
+          </button>
+        </div>
+        <div class="music-dock__progress" id="musicProgress" role="slider" tabindex="0" aria-label="Seek through Tum Se Hi" aria-valuemin="0" aria-valuemax="323" aria-valuenow="0" aria-valuetext="0:00 of 5:23">
+          <div class="music-dock__track">
+            <div class="music-dock__fill" id="musicFill"></div>
+            <div class="music-dock__thumb" id="musicThumb"></div>
+          </div>
+        </div>
+        <div class="music-dock__times" aria-hidden="true"><span id="musicTime">0:00</span><span id="musicDur">5:23</span></div>
+      </div>
+    </aside>
+
+  </div><!-- /#page -->
+
+  <!-- ══════════════ INTRO / ENVELOPE ══════════════ -->
+  <div class="intro" id="intro" role="dialog" aria-modal="true" aria-labelledby="intro-title" aria-describedby="intro-desc">
+    <div class="intro__bg" aria-hidden="true"></div>
+    <div class="intro__stars" aria-hidden="true"></div>
+    <div class="intro__scroll">
+    <div class="intro__content">
+      <p class="intro__eyebrow">Srijan <span aria-hidden="true">♥</span> Monali · New Year 2027</p>
+      <h1 class="intro__title" id="intro-title">A little something<br><em>made only for you.</em></h1>
+      <p class="intro__desc" id="intro-desc">Before the clock turns another year, I wanted to give you a place where our little world lives. Best experienced with sound on.</p>
+
+      <button class="open-letter" id="enterBtn" type="button">
+        <span class="envelope" aria-hidden="true">
+          <span class="envelope__back"></span>
+          <span class="envelope__letter">
+            <span class="envelope__letter-overline">FOR MONALI</span>
+            <span class="envelope__letter-script">with all my heart</span>
+            <span class="envelope__letter-lines"><i></i><i></i></span>
+          </span>
+          <span class="envelope__front">
+            <span class="envelope__fold envelope__fold--left"></span>
+            <span class="envelope__fold envelope__fold--right"></span>
+            <span class="envelope__fold envelope__fold--bottom"></span>
+          </span>
+          <span class="envelope__flap"></span>
+          <span class="envelope__seal"><span class="envelope__seal-inner">S<svg viewBox="0 0 24 24"><path d="M12 21.1 10.6 19.8C5.4 15.1 2 12 2 8.3 2 5.2 4.4 3 7.4 3c1.7 0 3.4.8 4.6 2.1C13.2 3.8 14.9 3 16.6 3 19.6 3 22 5.2 22 8.3c0 3.7-3.4 6.8-8.6 11.5L12 21.1Z"/></svg>M</span></span>
+        </span>
+        <span class="open-letter__cta">
+          <span>Open with all my heart</span>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </span>
+      </button>
+
+      <p class="intro__hint">
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>
+        <em>Tum Se Hi</em> is waiting inside · tap to begin
+      </p>
+    </div>
+    </div>
+    <span class="intro__corner intro__corner--tl" aria-hidden="true">31 · 12 · 2026</span>
+    <span class="intro__corner intro__corner--tr" aria-hidden="true">For Monali</span>
+    <span class="intro__corner intro__corner--bl" aria-hidden="true">From Srijan</span>
+    <span class="intro__corner intro__corner--br" aria-hidden="true">01 · 01 · 2027</span>
+  </div>
+
+  <!-- ══════════════ LIGHTBOX ══════════════ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lbTitle" hidden>
+    <div class="lightbox__backdrop" data-close></div>
+    <div class="lightbox__shell" role="document">
+      <button class="icon-btn lightbox__close" id="lbClose" type="button" aria-label="Close memory viewer">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <button class="icon-btn lightbox__nav lightbox__nav--prev" id="lbPrev" type="button" aria-label="Previous memory">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+      </button>
+      <figure class="lightbox__figure">
+        <div class="lightbox__imgwrap">
+          <img id="lbImg" alt="">
+        </div>
+        <figcaption class="lightbox__cap">
+          <div class="lightbox__meta">
+            <span id="lbCount">01 / 06</span>
+            <span class="lightbox__script" id="lbScript"></span>
+          </div>
+          <h3 id="lbTitle"></h3>
+          <p id="lbText"></p>
+        </figcaption>
+      </figure>
+      <button class="icon-btn lightbox__nav lightbox__nav--next" id="lbNext" type="button" aria-label="Next memory">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="grain" aria-hidden="true"></div>
+
+  <audio id="song" src="assets/audio/tum-se-hi.mp3" loop preload="auto"></audio>
+
+  <noscript>
+    <div class="noscript-note">This little love letter needs JavaScript switched on to open. ♥</div>
+  </noscript>
+
+  <script src="js/heart.js" defer></script>
+  <script src="js/sky.js" defer></script>
+  <script src="js/carousel.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
